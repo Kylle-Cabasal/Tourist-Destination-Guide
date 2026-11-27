@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Wonders of Cavite</title>
+    <link rel="stylesheet" href="tourist-design.css">
+</head>
+<body>
+
+    <!-- HIDDEN CHECKBOX FOR MOBILE DRAWER (Pure CSS) -->
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+
+    <!-- MOBILE HAMBURGER BUTTON -->
+    <label for="menu-toggle" class="hamburger-btn" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <!-- MOBILE SLIDE-OUT MENU -->
+    <aside class="slide-menu">
+        <div class="slide-header">
+            <span class="menu-label">NAVIGATION</span>
+            <label for="menu-toggle" class="close-btn">×</label>
+        </div>
+        <ul class="slide-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#travel-tips">Routes &amp; Food Guide</a></li>
+            <li><a href="#contact">Transit &amp; Feedback</a></li>
+        </ul>
+    </aside>
+
+    <!-- =====================================================
+         HERO BANNER (Full-Bleed Scenic Photo + Editorial Overlay)
+         ===================================================== -->
+    <header id="home" class="hero-header">
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+
+        <!-- Top Navigation Bar inside Hero -->
+        <nav class="top-navbar" aria-label="Primary Navigation">
+            <a href="#home" class="brand-mark">
+                <span class="brand-badge">PH • IV-A</span>
+                <span class="brand-text">Cavite Travel Guide</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#travel-tips">Routes &amp; Food</a></li>
+                <li><a href="#contact">Transit &amp; Feedback</a></li>
+            </ul>
+        </nav>
+
+        <!-- Left-Aligned Hero Copy over Full-Bleed Scenic Background -->
+        <div class="hero-body">
+            <div class="hero-copy">
+                <span class="hero-kicker">CAVITE PROVINCE • LOCAL FIELD GUIDE</span>
+                <h1>7 Wonders of Cavite</h1>
+                <p class="typewriter-box">
+                    <span class="type-line line-1">A local guide to highland ridges,</span>
+                    <span class="type-line line-2">historic shrines, and lush natural</span>
+                    <span class="type-line line-3">escapes.</span>
+                </p>
+            </div>
+        </div>
+
+        <p class="hero-caption">Ridge Overlook • Taal Lake &amp; Volcano Crater</p>
+    </header>
+
+    <!-- =====================================================
+         4-CARD QUICK FACTS STRIP (Clean Summary Band Below Hero)
+         ===================================================== -->
+    <section class="summary-band" aria-label="Cavite at a Glance">
+        <div class="summary-grid">
+            <article class="summary-card">
+                <span class="summary-index">01 • GATEWAY</span>
+                <h2 class="summary-title">✈ Road &amp; Bus Corridors</h2>
+                <p class="summary-value">Reached from Metro Manila via CAVITEX, Aguinaldo Hwy, or SLEX/CALAX—travel time depends heavily on traffic and your stop</p>
+            </article>
+            <article class="summary-card">
+                <span class="summary-index">02 • CLIMATE</span>
+                <h2 class="summary-title">☀ Best Season</h2>
+                <p class="summary-value">November – May (Cool ridge mornings &amp; dry forest trails)</p>
+            </article>
+            <article class="summary-card">
+                <span class="summary-index">03 • 3 TRAVEL ZONES</span>
+                <h2 class="summary-title">★ Heritage, Ridge &amp; Wilds</h2>
+                <p class="summary-value">North Shrines (Kawit/Imus), Tagaytay Ridge &amp; West Trails (Maragondon/Bailen)</p>
+            </article>
+            <article class="summary-card">
+                <span class="summary-index">04 • SUGGESTED PACE</span>
+                <h2 class="summary-title">⏱ 1 – 2 Day Loops</h2>
+                <p class="summary-value">Pair Kawit–Imus–Tagaytay in 1 day; save Maragondon–Bailen for Day 2</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT CANVAS -->
+    <main class="main-canvas">
+
+        <!-- =====================================================
+             DESTINATIONS SECTION (Pure CSS Looping Carousel)
+             ===================================================== -->
+        <section id="destinations" class="destinations-section">
+            <div class="section-head">
+                <span class="section-tag">CURATED PROVINCE GUIDE</span>
+                <h2>7 Featured Wonders</h2>
+                <p>Select any landmark below for practical access notes, must-do experiences, and local transit directions.</p>
+            </div>
+
+            <div class="carousel-wrapper">
+                <!-- Hidden Radio Controls for the 7 Slides -->
+                <input type="radio" name="wonder-slider" id="dest-1" class="slide-radio" checked>
+                <input type="radio" name="wonder-slider" id="dest-2" class="slide-radio">
+                <input type="radio" name="wonder-slider" id="dest-3" class="slide-radio">
+                <input type="radio" name="wonder-slider" id="dest-4" class="slide-radio">
+                <input type="radio" name="wonder-slider" id="dest-5" class="slide-radio">
+                <input type="radio" name="wonder-slider" id="dest-6" class="slide-radio">
+                <input type="radio" name="wonder-slider" id="dest-7" class="slide-radio">
+
+                <!-- Quick Destination Pills -->
+                <div class="wonder-pills" aria-label="Quick select destination">
+                    <label for="dest-1" class="wonder-pill pill-1">01 Picnic Grove</label>
+                    <label for="dest-2" class="wonder-pill pill-2">02 Aguinaldo Shrine</label>
+                    <label for="dest-3" class="wonder-pill pill-3">03 Corregidor</label>
+                    <label for="dest-4" class="wonder-pill pill-4">04 Sky Ranch</label>
+                    <label for="dest-5" class="wonder-pill pill-5">05 Pico de Loro</label>
+                    <label for="dest-6" class="wonder-pill pill-6">06 Imus Cathedral</label>
+                    <label for="dest-7" class="wonder-pill pill-7">07 Malibik-libik Falls</label>
+                </div>
+
+                <div class="carousel-viewport">
+
+                    <!-- WONDER 1: TAGAYTAY PICNIC GROVE -->
+                    <article class="wonder-slide slide-1 theme-highland">
+                        <div class="slide-visual">
+                            <img src="picnicgrove.png" alt="Tagaytay Picnic Grove cottages overlooking Taal Volcano">
+                            <span class="wonder-badge">01 / 07 • TAGAYTAY RIDGE ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">BARANGAY SUNGAY EAST, TAGAYTAY CITY</span>
+                            <h3>Tagaytay Picnic Grove</h3>
+                            <p>Perched along the cool Tagaytay ridge, this open-air hillside park offers unobstructed views of Taal Volcano and Lake, wooden picnic huts, eco-trails, and crisp mountain air.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Walk the ridge eco-boardwalk, rent a hillside cottage, and grab hot buko pie or native coffee nearby.</li>
+                                <li><strong>Hours &amp; Access:</strong> Open daily 7:00 AM – 7:00 PM; modest entrance and cottage rental fees apply at the gate.</li>
+                                <li><strong>Getting There:</strong> Ride a Tagaytay-bound bus from PITX to Olivarez Plaza, then take a short jeepney or tricycle ride along Tagaytay–Calamba Rd.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-7" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-2" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 2: AGUINALDO SHRINE -->
+                    <article class="wonder-slide slide-2 theme-heritage">
+                        <div class="slide-visual">
+                            <img src="aguinaldoshrine2.jpg" alt="Aguinaldo Shrine illuminated at twilight in Kawit, Cavite">
+                            <span class="wonder-badge">02 / 07 • HISTORIC NORTH ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">Tirona Hwy, Kaingen, Kawit, Cavite</span>
+                            <h3>Aguinaldo Shrine</h3>
+                            <p>The ancestral mansion of General Emilio Aguinaldo where Philippine Independence was proclaimed on June 12, 1898, featuring preserved period rooms, secret passages, and museum galleries.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> View the Independence Balcony, spot the hidden escape passageways, and stroll Freedom Park across the street.</li>
+                                <li><strong>Hours &amp; Access:</strong> Open Tue–Sun, 8:00 AM – 4:00 PM (closed Mondays); free admission under the National Historical Commission.</li>
+                                <li><strong>Getting There:</strong> Take CAVITEX (Kawit Exit) by car, or board a Naic/Tanza/Cavite City bus from PITX and alight directly in front of the shrine.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-1" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-3" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 3: CORREGIDOR ISLAND -->
+                    <article class="wonder-slide slide-3 theme-coastal">
+                        <div class="slide-visual">
+                            <img src="corregidor-island-scaled.jpg" alt="Corregidor Island ruins and Filipino-American Friendship memorial">
+                            <span class="wonder-badge">03 / 07 • MANILA BAY ISLAND ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">CAVITE CITY / MANILA BAY</span>
+                            <h3>Corregidor Island</h3>
+                            <p>Known as "The Rock," this historic island fortress guarding the entrance to Manila Bay preserves World War II barracks, coastal artillery batteries, Malinta Tunnel, and war memorials.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Join a guided tram tour through Mile-Long Barracks, Battery Way, Pacific War Memorial, and the Malinta Tunnel light-and-sound show.</li>
+                                <li><strong>Hours &amp; Access:</strong> Accessible via scheduled day-tour ferry packages; book ferry seats in advance and bring sun protection.</li>
+                                <li><strong>Getting There:</strong> Board an accredited tour ferry from Manila Bay terminals (CCP/Esplanade area) or arrange chartered boat transfers via Cavite City.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-2" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-4" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 4: SKY RANCH TAGAYTAY -->
+                    <article class="wonder-slide slide-4 theme-twilight">
+                        <div class="slide-visual">
+                            <img src="skyranch2.jpg" alt="Sky Ranch Tagaytay carousel and Sky Eye Ferris wheel at twilight">
+                            <span class="wonder-badge">04 / 07 • TAGAYTAY RIDGE ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">KM. 60 AGUINALDO HWY, TAGAYTAY CITY</span>
+                            <h3>Sky Ranch Tagaytay</h3>
+                            <p>Home to the iconic 63-meter Sky Eye Ferris wheel and classic grand carousel, this lively ridge-side amusement park pairs neon evening lights with cool Tagaytay air.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Time your Sky Eye gondola ride around 5:30 PM for golden-hour Taal views followed by the park's twilight light display.</li>
+                                <li><strong>Hours &amp; Access:</strong> Typically open 10:00 AM – 10:00 PM on weekdays and 8:00 AM – 10:00 PM on weekends; separate gate and ride tickets apply.</li>
+                                <li><strong>Getting There:</strong> Any Nasugbu- or Mendez-bound bus from PITX via Aguinaldo Highway drops off right beside the park entrance.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-3" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-5" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 5: MT. PICO DE LORO -->
+                    <article class="wonder-slide slide-5 theme-summit">
+                        <div class="slide-visual">
+                            <img src="picodeloro.jpg" alt="Mt. Pico de Loro monolith peak in Maragondon">
+                            <span class="wonder-badge">05 / 07 • WESTERN ECO-TRAILS ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">MT. PALAY-PALAY PROTECTED LANDSCAPE, MARAGONDON</span>
+                            <h3>Mt. Pico de Loro</h3>
+                            <p>The highest peak in Cavite at 664+ MASL, famous for its dramatic parrot's-beak rock monolith rising above lush forest ridges and offering 360-degree views of Cavite and Manila Bay.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Hike the shaded woodland trail to the summit campsite and capture panoramic ridge views alongside the iconic monolith.</li>
+                                <li><strong>Hours &amp; Access:</strong> Early morning jump-off (6:00 AM – 8:00 AM) recommended; mandatory DENR registration, environmental fee, and local guide required.</li>
+                                <li><strong>Getting There:</strong> Drive via Ternate–Nasugbu Road to the DENR jump-off, or take a Ternate bus from PITX and hire a local tricycle to the trailhead.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-4" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-6" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 6: DIOCESAN SHRINE AND CATHEDRAL PARISH OF OUR LADY OF THE PILLAR -->
+                    <article class="wonder-slide slide-6 theme-cathedral">
+                        <div class="slide-visual">
+                            <img src="ourladyimus.jpg" alt="Diocesan Shrine and Cathedral Parish of Our Lady of the Pillar in Imus, Cavite">
+                            <span class="wonder-badge">06 / 07 • HISTORIC NORTH ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">POBLACION, IMUS CITY, CAVITE</span>
+                            <h3>Diocesan Shrine &amp; Cathedral Parish of Our Lady of the Pillar</h3>
+                            <p>Built in the 19th century out of weathered adobe stone, this historic seat of the Diocese of Imus stands as a centerpiece of Caviteño faith, colonial architecture, and revolutionary history.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Admire the coral-and-adobe bell tower, light a candle inside the sanctuary, and walk across to Imus Plaza and the historic Bridge of Isabel II.</li>
+                                <li><strong>Hours &amp; Access:</strong> Open daily for prayer and scheduled Masses; free entry—observe modest church attire and quiet hours during services.</li>
+                                <li><strong>Getting There:</strong> Located along the northern corridor south of Kawit; take an Aguinaldo Highway jeepney or bus toward Imus Town Plaza.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-5" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-7" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                    <!-- WONDER 7: MALIBIK-LIBIK FALLS -->
+                    <article class="wonder-slide slide-7 theme-waterfall">
+                        <div class="slide-visual">
+                            <img src="malibik-libik-falls.jpg" alt="Malibik-libik Falls cascading through a narrow forest gorge in Bailen, Cavite">
+                            <span class="wonder-badge">07 / 07 • WESTERN ECO-TRAILS ZONE</span>
+                        </div>
+                        <div class="slide-info">
+                            <span class="location-tag">BRGY. LUMIPA, GEN. EMILIO AGUINALDO (BAILEN)</span>
+                            <h3>Malibik-libik Falls</h3>
+                            <p>Tucked inside a dramatic, vine-draped canyon where three rivers converge, this secluded waterfall cascades through a narrow rock cleft into a deep, tranquil emerald basin.</p>
+                            <ul class="highlights-list">
+                                <li><strong>Must-Do:</strong> Trek the bamboo-lined canyon trail down to the natural basin, cool off by the shallow bank, and photograph the towering cliff cleft.</li>
+                                <li><strong>Hours &amp; Access:</strong> Open daytime hours (7:00 AM – 4:00 PM); register at the barangay outpost and hire an accredited local guide for the steep descent.</li>
+                                <li><strong>Getting There:</strong> Reach Bailen town proper via Alfonso or Maragondon roads, then take a local tricycle or habal-habal to the Brgy. Lumipa jump-off.</li>
+                            </ul>
+                        </div>
+                        <label for="dest-6" class="nav-arrow prev" aria-label="Previous destination">❮</label>
+                        <label for="dest-1" class="nav-arrow next" aria-label="Next destination">❯</label>
+                    </article>
+
+                </div>
+
+                <!-- Bottom Dot Indicators -->
+                <div class="carousel-dots">
+                    <label for="dest-1" class="dot dot-1" aria-label="Go to Destination 1"></label>
+                    <label for="dest-2" class="dot dot-2" aria-label="Go to Destination 2"></label>
+                    <label for="dest-3" class="dot dot-3" aria-label="Go to Destination 3"></label>
+                    <label for="dest-4" class="dot dot-4" aria-label="Go to Destination 4"></label>
+                    <label for="dest-5" class="dot dot-5" aria-label="Go to Destination 5"></label>
+                    <label for="dest-6" class="dot dot-6" aria-label="Go to Destination 6"></label>
+                    <label for="dest-7" class="dot dot-7" aria-label="Go to Destination 7"></label>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             ROUTES, LOCAL FOOD & TRAVEL TIPS SECTION
+             ===================================================== -->
+        <section id="travel-tips" class="info-section">
+            <div class="section-head">
+                <span class="section-tag">LOCAL INSIDER PLANNER</span>
+                <h2>Practical Routes, Food Stops &amp; Field Tips</h2>
+                <p>Cavite spans coastal towns, central plazas, and mountain ridges—group your stops by zone for a smooth trip.</p>
+            </div>
+
+            <div class="three-col-grid">
+                <article class="info-card">
+                    <h3>Practical Route Ideas</h3>
+                    <ol class="itinerary-list">
+                        <li><strong>North Heritage Stops (Kawit &amp; Imus):</strong> Nearby along the northern corridor, though traffic along Tirona and Aguinaldo Highways can slow down movement at any hour.</li>
+                        <li><strong>Tagaytay Ridge (Picnic Grove &amp; Sky Ranch):</strong> Best paired together on the ridge, with midday lunch and late-afternoon/evening rides—expect heavy weekend congestion.</li>
+                        <li><strong>West Trails (Maragondon &amp; Bailen):</strong> Farther inland and upland; plan around early jump-offs, trail conditions, and daylight rather than rushing multiple stops.</li>
+                        <li><strong>Corregidor Island:</strong> Requires a separate ferry/tour schedule across Manila Bay rather than a standard road loop.</li>
+                    </ol>
+                </article>
+
+                <article class="info-card">
+                    <h3>What to Eat &amp; Bring Home</h3>
+                    <ul class="styled-list">
+                        <li><strong>Tagaytay Ridge:</strong> Steaming <em>bulalo</em> along Mahogany Market or ridge-side diners, paired with crispy <em>tawilis</em>.</li>
+                        <li><strong>Imus &amp; Kawit:</strong> Savory garlic-rich <em>Imus longganisa</em>, <em>kakanin</em> (rice cakes), and traditional <em>kesong puti</em>.</li>
+                        <li><strong>Upland Coffee &amp; Pasalubong:</strong> Freshly roasted Amadeo <em>kapeng barako</em>, warm <em>buko pie</em>, and pineapple tarts along the highway.</li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <h3>Smart Field Tips</h3>
+                    <ul class="styled-list">
+                        <li><strong>Beat Weekend Ridge Traffic:</strong> Reach Tagaytay early on Saturdays and Sundays, or use SLEX/CALAX exits to bypass Aguinaldo Hwy bottlenecks.</li>
+                        <li><strong>Dress for Two Climates:</strong> Bring a light windbreaker for breezy Tagaytay evenings and modest attire for Imus Cathedral.</li>
+                        <li><strong>Trail &amp; Cash Readiness:</strong> Wear grippy trail shoes for Bailen/Maragondon and carry small bills for barangay guides, tricycles, and parking.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             CONTACT / VISITOR FEEDBACK SECTION
+             ===================================================== -->
+        <section id="contact" class="info-section">
+            <div class="section-head">
+                <span class="section-tag">COMMUTER CHEAT SHEET &amp; FEEDBACK</span>
+                <h2>Getting Around &amp; Visitor Notes</h2>
+                <p>Quick highway/commuter pointers plus a space to share your favorite Cavite stop.</p>
+            </div>
+
+            <div class="contact-grid">
+                <form class="feedback-form" action="#contact" method="get">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="visitor-name">Full Name</label>
+                            <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitor-email">Email Address</label>
+                            <input type="email" id="visitor-email" name="visitor-email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="favorite-wonder">Favorite Wonder of Cavite</label>
+                        <select id="favorite-wonder" name="favorite-wonder">
+                            <option value="picnic-grove">01 • Tagaytay Picnic Grove</option>
+                            <option value="aguinaldo-shrine">02 • Aguinaldo Shrine</option>
+                            <option value="corregidor">03 • Corregidor Island</option>
+                            <option value="sky-ranch">04 • Sky Ranch Tagaytay</option>
+                            <option value="pico-de-loro">05 • Mt. Pico de Loro</option>
+                            <option value="imus-cathedral">06 • Diocesan Shrine &amp; Cathedral of Our Lady of the Pillar</option>
+                            <option value="malibik-libik-falls">07 • Malibik-libik Falls</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="visitor-message">Feedback or Travel Suggestion</label>
+                        <textarea id="visitor-message" name="visitor-message" rows="4" placeholder="Share a local food tip, trail update, or question about Cavite..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Feedback</button>
+                </form>
+
+                <aside class="info-card contact-aside">
+                    <h3>Cavite Commuter &amp; Driver Cheat Sheet</h3>
+                    <p>Navigating Cavite is straightforward once you match your destination to the right main corridor:</p>
+                    <ul class="styled-list">
+                        <li><strong>Via PITX Buses (Parañaque):</strong> Board buses bound for <em>Tagaytay/Nasugbu</em> (for Imus, Picnic Grove, Sky Ranch) or <em>Naic/Ternate</em> (for Kawit &amp; Pico de Loro).</li>
+                        <li><strong>By Private Car:</strong> Use <strong>CAVITEX</strong> for Kawit &amp; Imus; use <strong>SLEX / CALAX</strong> (Silang/Sta. Rosa–Tagaytay exits) for faster weekend access to Tagaytay.</li>
+                        <li><strong>Last-Mile Rides:</strong> Tricycles and <em>habal-habal</em> serve trail jump-offs in Maragondon and Brgy. Lumipa, Bailen—agree on round-trip pickup times beforehand.</li>
+                        <li><strong>Back to Top:</strong> <a href="#home" class="inline-link">Return to Top</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>7 Wonders of Cavite • Local Tourist Destination &amp; Route Guide</p>
+    </footer>
+
+</body>
+</html>
